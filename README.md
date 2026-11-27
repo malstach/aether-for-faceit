@@ -13,7 +13,7 @@
 
 <br/>
 
-<img src="screenshots/slide_1.png" alt="Aether for FACEIT — Native Chrome Side Panel & Themes" width="100%"/>
+<img src="slide_1.png" alt="Aether for FACEIT — Native Chrome Side Panel & Themes" width="100%"/>
 
 </div>
 
@@ -29,12 +29,12 @@ Most FACEIT visual tools inject heavy overlays into every tab, break stats exten
 
 <table>
   <tr>
-    <td><img src="screenshots/slide_2.png" alt="Liquid Glass UI & Protected Badges" width="100%"/></td>
-    <td><img src="screenshots/slide_3.png" alt="Live WebGL2, Local Video & Wallpaper Engine" width="100%"/></td>
+    <td><img src="slide_2.png" alt="Liquid Glass UI & Protected Badges" width="100%"/></td>
+    <td><img src="slide_3.png" alt="Live WebGL2, Local Video & Wallpaper Engine" width="100%"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/slide_4.png" alt="Clean Layout & Optional Match QoL" width="100%"/></td>
-    <td><img src="screenshots/slide_5.png" alt="1-Click Pinterest Wallpapers, Backups & Privacy" width="100%"/></td>
+    <td><img src="slide_4.png" alt="Clean Layout & Optional Match QoL" width="100%"/></td>
+    <td><img src="slide_5.png" alt="1-Click Pinterest Wallpapers, Backups & Privacy" width="100%"/></td>
   </tr>
 </table>
 
