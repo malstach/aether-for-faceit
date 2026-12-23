@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23T15:45:01.026Z",
+  "badges": {
+    "-targett": {
+      "role": "tester",
+      "label": "Tester",
+      "colorHex": "#38BDF8"
+    },
+    "mer1t-": {
+      "role": "owner",
+      "label": "Creator",
+      "colorHex": "#E36D6D"
+    }
+  }
+}
